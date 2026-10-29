@@ -1,7 +1,7 @@
 class BackendConfig {
   const BackendConfig._();
 
-  static const String baseUrl = 'http://127.0.0.1:8000';
+  static const String baseUrl = 'https://anglesyncbackend-production.up.railway.app';
 
   static String resolveUrl(String? path) {
     if (path == null || path.isEmpty) {
